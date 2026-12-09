@@ -1,20 +1,20 @@
 {
-  "name": "dataclasses_avroschema",
-  "package": "dataclasses-avroschema",
-  "version": "1.0.0",
-  "title": "مكتبة dataclasses_avroschema — مكتبة dataclasses_avroschema للغة APL للغة APL",
-  "description": "مكتبة dataclasses_avroschema للغة APL. كلمات عربية للغة APL تلف حزمة dataclasses_avroschema.",
-  "entry": "dataclasses_avroschema_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dataclasses-avroschema"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dataclasses_avroschema"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dataclasses_avroschema"
+ "name": "dataclasses_avroschema",
+ "package": "dataclasses-avroschema",
+ "version": "1.0.0",
+ "title": "مكتبة dataclasses_avroschema للغة APL",
+ "description": "مكتبة dataclasses_avroschema للغة APL. كلمات عربية للغة APL تلف حزمة dataclasses_avroschema.",
+ "entry": "dataclasses_avroschema_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dataclasses-avroschema"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dataclasses_avroschema"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dataclasses_avroschema"
 }
